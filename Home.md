@@ -10,6 +10,6 @@ Activity Lifecycle, Quelle: http://developer.android.com
 
 some drawings about the game mechanics:
 
+![extended screen](https://onedrive.live.com/?cid=6F22CA240165587A&id=6f22ca240165587a!177&v=3)
 
-
-
+![game screen build](https://onedrive.live.com/?cid=6F22CA240165587A&id=6f22ca240165587a!178&v=3)
