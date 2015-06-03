@@ -8,6 +8,8 @@ Activity Lifecycle, Quelle: http://developer.android.com
 
 ![activity_lifecycle](http://developer.android.com/images/activity_lifecycle.png)
 
+some drawings about the game mechanics:
+
 
 
 
