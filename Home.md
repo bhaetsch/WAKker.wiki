@@ -12,4 +12,4 @@ some drawings about the game mechanics:
 
 ![extended screen](http://solprime.de/files/solprime/upload/Allgemeine%20Bilder/matzeTest/20150602_111555_resized.jpg)
 
-![game screen build](https://onedrive.live.com/?cid=6F22CA240165587A&id=6f22ca240165587a!178&v=3)
+![game screen build](http://solprime.de/files/solprime/upload/Allgemeine%20Bilder/matzeTest/20150602_111555_resized.jpg)
