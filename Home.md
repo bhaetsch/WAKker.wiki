@@ -8,7 +8,7 @@ Activity Lifecycle, Quelle: http://developer.android.com
 
 ![activity_lifecycle](http://developer.android.com/images/activity_lifecycle.png)
 
-some drawings about the game mechanics:
+some drawings about the game mechanics(maybe i do better ones later):
 
 ![extended screen](http://solprime.de/files/solprime/upload/Allgemeine%20Bilder/matzeTest/20150602_111555_resized.jpg)
 
